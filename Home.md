@@ -1,3 +1,3 @@
 Welcome to the groovebasin wiki!
 
-* [Local Development](Local Development)
+* [Local Development with Vagrant](Local Development)
