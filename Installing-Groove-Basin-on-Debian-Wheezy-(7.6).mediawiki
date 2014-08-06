@@ -15,8 +15,8 @@ cd
 Then one of three options:
 
 <ol>
-  <li><kbd>mkdir music</kbd></li>
-  <li>Or: <kbd>ln -s your/music/tree/directory music</kbd></li>
+  <li>mkdir music</li>
+  <li>Or: ln -s your/music/tree/directory music</li>
   <li>Or, better yet, change the path in the file config.js. The server will generate one the first time you run it if it doesn't find one.</li>
 </ol>
 
